@@ -1,0 +1,308 @@
+[
+  {
+    "messages": [
+      {"role": "user", "content": "Create a cube"},
+      {"role": "assistant", "content": "cube(10);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Generate a centered cube with side 20"},
+      {"role": "assistant", "content": "cube(20, center=true);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "یک مکعب مستطیل 40 در 30 در 15 بساز"},
+      {"role": "assistant", "content": "cube([40, 30, 15]);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "یک مکعب متمرکز 30 در 30 در 30 بساز"},
+      {"role": "assistant", "content": "cube([30, 30, 30], center=true);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Generate a tall rectangular prism 20 by 20 by 80"},
+      {"role": "assistant", "content": "cube([20, 20, 80]);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "یک مکعب نامتمرکز 12 در 12 در 12 بساز"},
+      {"role": "assistant", "content": "cube(12);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Generate a cylinder with radius 10 and height 30"},
+      {"role": "assistant", "content": "cylinder(h=30, r=10);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "یک استوانه با قطر 20 و ارتفاع 50 بساز"},
+      {"role": "assistant", "content": "cylinder(h=50, d=20);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Create a centered cylinder diameter 30 height 40"},
+      {"role": "assistant", "content": "cylinder(h=40, d=30, center=true);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "یک استوانه متمرکز با شعاع 15 و ارتفاع 60 بساز"},
+      {"role": "assistant", "content": "cylinder(h=60, r=15, center=true);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Create a short wide cylinder diameter 80 height 15"},
+      {"role": "assistant", "content": "cylinder(h=15, d=80);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Create a narrow cylinder radius 5 height 120"},
+      {"role": "assistant", "content": "cylinder(h=120, r=5);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Create a flat rectangular plate 80 by 60 by 5"},
+      {"role": "assistant", "content": "cube([80, 60, 5]);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Generate a centered rectangular block 45 by 35 by 20"},
+      {"role": "assistant", "content": "cube([45, 35, 20], center=true);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Generate a sphere with radius 15"},
+      {"role": "assistant", "content": "sphere(r=15);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "یک کره با قطر 30 بساز"},
+      {"role": "assistant", "content": "sphere(d=30);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Model a wide flat disc with radius 55 and height 4"},
+      {"role": "assistant", "content": "cylinder(h=4, r=55);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "I need a tall thin rod, diameter 7, height 150"},
+      {"role": "assistant", "content": "cylinder(h=150, d=7);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Give me a slender block sized 10x10x90"},
+      {"role": "assistant", "content": "cube([10, 10, 90]);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Create a very thin square sheet 75x75x1"},
+      {"role": "assistant", "content": "cube([75, 75, 1]);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Design a low-profile cylinder radius 65 height 9"},
+      {"role": "assistant", "content": "cylinder(h=9, r=65);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Could you generate a sphere of diameter 90?"},
+      {"role": "assistant", "content": "sphere(d=90);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Please produce a cube centered at origin with side 65"},
+      {"role": "assistant", "content": "cube(65, center=true);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Can you make a cylindrical peg with diameter 9 and height 30?"},
+      {"role": "assistant", "content": "cylinder(h=30, d=9);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Build a square cross-section bar 22x22x75 centered"},
+      {"role": "assistant", "content": "cube([22, 22, 75], center=true);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "I need a needle-thin cylinder, diameter 3, height 180"},
+      {"role": "assistant", "content": "cylinder(h=180, d=3);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "یک استوانه‌ی سوزنی با قطر ۵ و ارتفاع ۲۵۰ در مرکز بساز"},
+      {"role": "assistant", "content": "cylinder(h=250, d=5, center=true);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Design a pin-like cylinder, radius 4, height 120, centered"},
+      {"role": "assistant", "content": "cylinder(h=120, r=4, center=true);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "I want a solid cube 67 units on each side, not centered"},
+      {"role": "assistant", "content": "cube(67, center=false);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Create an ultra-thin sheet 400x200x1 centered"},
+      {"role": "assistant", "content": "cube([400, 200, 1], center=true);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Design a chunky cylinder diameter 43 height 43 not centered"},
+      {"role": "assistant", "content": "cylinder(h=43, d=43, center=false);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "I need a very flat disk, radius 120, height 2, centered"},
+      {"role": "assistant", "content": "cylinder(h=2, r=120, center=true);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "I need a mounting block, 80 mm long, 60 wide and 25 thick."},
+      {"role": "assistant", "content": "cube([80, 60, 25]);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Design a long guide pin, 6 mm diameter, 120 mm length."},
+      {"role": "assistant", "content": "cylinder(h=120, d=6);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "برام یه صفحه نازک 150 در 100 با ضخامت 3 بساز"},
+      {"role": "assistant", "content": "cube([150, 100, 3]);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "A dowel pin, 5 mm diameter, 30 mm long, please."},
+      {"role": "assistant", "content": "cylinder(d=5, h=30);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "The gauge block is a 25 mm cube; give me the code."},
+      {"role": "assistant", "content": "cube(size=25);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "قطر ۴۰ میلیمتر، ارتفاع ۶۰ میلیمتر، یه استوانه بده"},
+      {"role": "assistant", "content": "cylinder(d=40, h=60);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "The riser block should be 50 x 50 x 100 mm, centered on the origin."},
+      {"role": "assistant", "content": "cube([50, 50, 100], center=true);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Give me a ball bearing blank, 20 mm diameter."},
+      {"role": "assistant", "content": "sphere(d=20);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Rough stock: a 40 mm cube using the size parameter."},
+      {"role": "assistant", "content": "cube(size=40);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "The rail is a long square bar 20 x 20 x 300 mm."},
+      {"role": "assistant", "content": "cube([20, 20, 300]);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "یه شفت باریک با شعاع 5 و طول 200"},
+      {"role": "assistant", "content": "cylinder(r=5, h=200);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Model a hardened ball, radius 6 mm."},
+      {"role": "assistant", "content": "sphere(6);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "The keystock is a long bar 8 x 8 x 250 mm."},
+      {"role": "assistant", "content": "cube([8, 8, 250]);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "یه دیسک نازک به قطر 60 و ضخامت 3 مرکز شده"},
+      {"role": "assistant", "content": "cylinder(h=3, d=60, center=true);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "A support post: square 25 x 25 mm, 120 mm tall."},
+      {"role": "assistant", "content": "cube([25, 25, 120]);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "A centered stub shaft, 20 mm diameter, 25 mm long."},
+      {"role": "assistant", "content": "cylinder(h=25, d=20, center=true);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "A precision cube gauge, size 50 mm, centered."},
+      {"role": "assistant", "content": "cube(size=50, center=true);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "Provide a hub blank, radius 30, height 20."},
+      {"role": "assistant", "content": "cylinder(r=30, h=20);"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "user", "content": "A slim gusset plate 80 x 25 x 3 mm."},
+      {"role": "assistant", "content": "cube([80, 25, 3]);"}
+    ]
+  }
+]
